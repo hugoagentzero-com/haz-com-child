@@ -32,6 +32,19 @@ settings:
         - tabs
         - tab
         - grid
+        - wrapper
+    # Param allowlists for haz_do blades (verb still gated by whitelist above).
+    haz_do:
+      wrapper:
+        # tag= for add="wrapper". Invalid/omitted → div. nav = BYO semantics.
+        tags:
+          - div
+          - section
+          - article
+          - aside
+          - header
+          - footer
+          - nav
   dates:
     default: publishdate
     publishdate:
