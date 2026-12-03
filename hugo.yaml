@@ -20,8 +20,8 @@ menus:
     - name: About
       pageRef: /about
       weight: 20
-    - name: How Much Joy Can HAZ Bring You?
-      pageRef: /how-much-joy-can-haz-bring-you
+    - name: The Joys of HAZ
+      pageRef: /the-joys-of-haz
       weight: 30
     - name: Getting Started
       pageRef: /getting-started
@@ -40,8 +40,8 @@ menus:
     - name: About
       pageRef: /about
       weight: 20
-    - name: How Much Joy Can HAZ Bring You?
-      pageRef: /how-much-joy-can-haz-bring-you
+    - name: The Joys of HAZ
+      pageRef: /the-joys-of-haz
       weight: 30
     - name: Getting Started
       pageRef: /getting-started
