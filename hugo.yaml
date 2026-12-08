@@ -23,11 +23,11 @@ menus:
     - name: The Joys of HAZ
       pageRef: /the-joys-of-haz
       weight: 30
-    - name: User Guide
-      pageRef: /user-guide
-      weight: 40
     - name: Getting Started
       pageRef: /user-guide/getting-started
+      weight: 40
+    - name: User Guide
+      pageRef: /user-guide
       weight: 45
     - name: Blog
       pageRef: /blog
@@ -46,11 +46,11 @@ menus:
     - name: The Joys of HAZ
       pageRef: /the-joys-of-haz
       weight: 30
-    - name: User Guide
-      pageRef: /user-guide
-      weight: 40
     - name: Getting Started
       pageRef: /user-guide/getting-started
+      weight: 40
+    - name: User Guide
+      pageRef: /user-guide
       weight: 45
     - name: Blog
       pageRef: /blog
