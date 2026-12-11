@@ -29,6 +29,7 @@ settings:
         - callout
         - list
         - list_toc
+        - details
         - tabs
         - tab
         - grid
