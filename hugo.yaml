@@ -32,6 +32,9 @@ menus:
     - name: Blog
       pageRef: /blog
       weight: 50
+    - name: FAQ
+      pageRef: /faq
+      weight: 55
     - name: Contact
       pageRef: /contact
       weight: 60
@@ -55,6 +58,9 @@ menus:
     - name: Blog
       pageRef: /blog
       weight: 50
+    - name: FAQ
+      pageRef: /faq
+      weight: 55
     - name: Contact
       pageRef: /contact
       weight: 60
