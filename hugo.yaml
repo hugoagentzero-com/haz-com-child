@@ -2,6 +2,12 @@ baseURL: https://example.org/
 languageCode: en-US
 title: Hugo Agent Zero
 
+markup:
+  goldmark:
+    parser:
+      attribute:
+        block: true
+
 minify:
   tdewolff:
     html:
