@@ -385,12 +385,17 @@ p.haz_tagline {
   border-radius: var(--pico-border-radius);
 }
 
+/* All summaries (glossary details, FAQ, …). */
+summary {
+  color: var(--haz_site_primary);
+}
+
 .haz_details > summary:not([role]),
 .haz_details > summary:not([role]):focus,
 .haz_details[open] > summary:not([role]),
 .haz_details[open] > summary:not([role]):not(:focus) {
   cursor: pointer;
-  color: var(--haz_chrome);
+  color: var(--haz_site_primary);
   line-height: 1.5rem;
 }
 
